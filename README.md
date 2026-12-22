@@ -1,38 +1,38 @@
-# Gestion des horaires
+# Timetable Manager
 
-Application de gestion des horaires par département.
+Timetable management app by department.
 
-## Fonctionnalités
+## Features
 
-- Départements
-- Horaires
+- Departments
+- Timetables
 
-## Technologies
+## Tech stack
 
 Django, SQLite
 
-## Lancer le projet en local
+## Run it locally
 
 ```bash
 git clone https://github.com/YannickMagayane/memoire_dorcas.git
 cd memoire_dorcas
 python3 -m venv .venv && source .venv/bin/activate
-pip install django  # aucune liste de dépendances dans le dépôt
+pip install django  # the repository has no dependency list
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## Organisation du code
+## Code layout
 
 - `horaire/`
 - `memoire/`
 - `user/`
 
-## Auteur
+## Author
 
-**Yannick Magayane**, ingénieur logiciel et data scientist à Lubumbashi (RD Congo)
+**Yannick Magayane**, software engineer and data scientist in Lubumbashi, DR Congo
 
-- E-mail : [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
-- LinkedIn : [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
-- GitHub : [YannickMagayane](https://github.com/YannickMagayane)
+- Email: [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
+- LinkedIn: [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
+- GitHub: [YannickMagayane](https://github.com/YannickMagayane)
